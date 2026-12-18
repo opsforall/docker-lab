@@ -13,7 +13,6 @@ Contenu : Docker Engine, Docker Compose v2, Buildx, hadolint, dive, trivy.
 ```bash
 docker version
 docker compose version
-docker run --rm hello-world
 ```
 
 ## Ouvrir une application dans le navigateur
@@ -24,26 +23,6 @@ docker run -d -p 8080:80 nginx
 
 Le port 8080 apparaît dans l'onglet **Ports** de VS Code. Cliquer sur l'icône du globe pour l'ouvrir.
 
-## Outils
-
-| Commande | Rôle |
-|---|---|
-| `hadolint Dockerfile` | Vérifier les bonnes pratiques d'un Dockerfile |
-| `dive mon-image` | Explorer les couches d'une image et leur taille |
-| `trivy image mon-image` | Scanner les vulnérabilités d'une image |
-| `docker buildx build` | Build multi-plateforme |
-
-Registry locale pour les TP de push :
-
-```bash
-docker run -d -p 5000:5000 --name registry registry:2
-docker tag mon-image localhost:5000/mon-image
-docker push localhost:5000/mon-image
-```
-
-## Raccourcis
-
-* `d` = `docker`, `dc` = `docker compose`, avec autocomplétion
 
 ## Quota et espace disque
 
